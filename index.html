@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="土耳其行程">
+<meta name="theme-color" content="#110e1a">
+<title>土耳其旅遊行程 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #110e1a;
+  --surface: #1c1728;
+  --surface2: #251f35;
+  --surface3: #2e2742;
+  --gold: #d4a843;
+  --gold-dim: rgba(212,168,67,0.15);
+  --gold-border: rgba(212,168,67,0.25);
+  --green: #5fb88a;
+  --green-dim: rgba(95,184,138,0.12);
+  --purple: #9b7fd4;
+  --purple-dim: rgba(155,127,212,0.12);
+  --blue: #5b9de0;
+  --blue-dim: rgba(91,157,224,0.12);
+  --red: #e07070;
+  --red-dim: rgba(224,112,112,0.12);
+  --orange: #e09050;
+  --orange-dim: rgba(224,144,80,0.12);
+  --teal: #50c8c0;
+  --teal-dim: rgba(80,200,192,0.12);
+  --text: #ece8f5;
+  --text-dim: #9893aa;
+  --text-faint: #625d78;
+  --border: rgba(255,255,255,0.07);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding-bottom: 60px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══ HERO ═══ */
+.hero {
+  position: relative;
+  padding: 44px 20px 32px;
+  text-align: center;
+  background: linear-gradient(180deg, #1e1530 0%, var(--bg) 100%);
+  overflow: hidden;
+}
+.hero::before {
+  content:'';
+  position:absolute; inset:0;
+  background: radial-gradient(ellipse 70% 60% at 50% 20%, rgba(212,168,67,0.10) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-stars {
+  position:absolute; inset:0; pointer-events:none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 15% 20%, rgba(255,255,255,0.7) 0%, transparent 100%),
+    radial-gradient(1px 1px at 80% 15%, rgba(255,255,255,0.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 40% 40%, rgba(255,255,255,0.4) 0%, transparent 100%),
+    radial-gradient(2px 2px at 70% 30%, rgba(255,255,255,0.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 25% 60%, rgba(255,255,255,0.3) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 90% 50%, rgba(255,255,255,0.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 55% 10%, rgba(255,255,255,0.6) 0%, transparent 100%);
+}
+.hero-icon { font-size: 2.6rem; display:block; margin-bottom:10px; }
+.hero h1 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+.hero-sub {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+.hero-meta {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.hero-pill {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 5px 14px;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+.hero-pill span { color: var(--text); font-weight: 500; }
+
+/* ═══ STICKY NAV ═══ */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(17,14,26,0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-tabs {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 4px;
+}
+.nav-tabs::-webkit-scrollbar { display: none; }
+.nav-tab {
+  flex-shrink: 0;
+  padding: 12px 14px;
+  font-size: 0.73rem;
+  font-weight: 500;
+  color: var(--text-faint);
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  font-family: 'Noto Sans TC', sans-serif;
+  background: none;
+  border-top: none; border-left: none; border-right: none;
+  letter-spacing: 0.03em;
+}
+.nav-tab:hover { color: var(--text-dim); }
+.nav-tab.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* ═══ LEGEND ═══ */
+.legend {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--border);
+}
+.legend::-webkit-scrollbar { display: none; }
+.leg-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+.leg-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ═══ CONTENT ═══ */
+.content { padding: 0 14px; }
+
+/* ═══ REGION HEADER ═══ */
+.region-header {
+  margin: 28px 0 0;
+  padding: 16px 16px 12px;
+  background: var(--surface);
+  border-radius: 16px 16px 0 0;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.region-icon { font-size: 1.5rem; }
+.region-name {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.region-desc { font-size: 0.72rem; color: var(--text-dim); margin-top: 1px; }
+
+/* ═══ DAY BLOCK ═══ */
+.day-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: none;
+  overflow: hidden;
+}
+.day-block:last-of-type, .day-block.last {
+  border-radius: 0 0 16px 16px;
+  margin-bottom: 4px;
+}
+.day-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px 11px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+}
+.day-badge {
+  background: var(--gold);
+  color: #110e1a;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 10px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.day-date {
+  font-size: 0.82rem;
+  color: var(--text);
+  font-weight: 500;
+}
+.day-weekday {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  margin-left: 2px;
+}
+.day-weather {
+  margin-left: auto;
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+/* ═══ TIMELINE ═══ */
+.timeline { padding: 14px 14px 6px 14px; }
+.tl-item {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 14px;
+  position: relative;
+}
+.tl-item:not(:last-child)::before {
+  content:'';
+  position: absolute;
+  left: 34px;
+  top: 32px;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+.tl-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 46px;
+}
+.tl-time {
+  font-size: 0.65rem;
+  color: var(--text-faint);
+  white-space: nowrap;
+  line-height: 1;
+  padding-top: 6px;
+  letter-spacing: 0.02em;
+}
+.tl-dot {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+.tl-body {
+  flex: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+.tl-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+.tl-note {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 7px;
+}
+.tl-tag {
+  font-size: 0.65rem;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 8px;
+  letter-spacing: 0.03em;
+}
+
+/* color themes */
+.c-sight .tl-dot { background: var(--green-dim); color: var(--green); }
+.c-sight .tl-title { color: var(--text); }
+.c-sight .tl-tag { background: var(--green-dim); color: var(--green); }
+.c-exp .tl-dot { background: var(--purple-dim); color: var(--purple); }
+.c-exp .tl-tag { background: var(--purple-dim); color: var(--purple); }
+.c-flight .tl-dot { background: var(--blue-dim); color: var(--blue); }
+.c-flight .tl-tag { background: var(--blue-dim); color: var(--blue); }
+.c-hotel .tl-dot { background: var(--gold-dim); color: var(--gold); }
+.c-hotel .tl-tag { background: var(--gold-dim); color: var(--gold); }
+.c-food .tl-dot { background: var(--orange-dim); color: var(--orange); }
+.c-food .tl-tag { background: var(--orange-dim); color: var(--orange); }
+.c-transit .tl-dot { background: rgba(255,255,255,0.08); color: var(--text-dim); }
+.c-transit .tl-tag { background: rgba(255,255,255,0.08); color: var(--text-dim); }
+
+/* ═══ FOOD CARD ═══ */
+.food-section {
+  margin: 0 14px 14px;
+  background: var(--surface3);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(224,144,80,0.2);
+}
+.food-section-header {
+  padding: 10px 14px 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-bottom: 1px solid var(--border);
+  background: var(--orange-dim);
+}
+.food-section-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--orange);
+  letter-spacing: 0.04em;
+}
+.food-cards { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 9px; }
+.food-card {
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+}
+.food-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.food-emoji { font-size: 1.3rem; flex-shrink: 0; margin-top: 1px; }
+.food-info { flex: 1; min-width: 0; }
+.food-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+.food-name-en { font-size: 0.7rem; color: var(--text-faint); margin-top: 1px; }
+.food-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+.food-badge {
+  font-size: 0.62rem;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--orange-dim);
+  color: var(--orange);
+}
+.food-badge.must { background: rgba(224,112,112,0.15); color: var(--red); }
+.food-badge.cheap { background: var(--green-dim); color: var(--green); }
+.food-badge.sweet { background: rgba(155,127,212,0.15); color: var(--purple); }
+.food-badge.sea { background: rgba(80,200,192,0.15); color: var(--teal); }
+.food-desc {
+  font-size: 0.73rem;
+  color: var(--text-dim);
+  margin-top: 6px;
+  line-height: 1.55;
+}
+
+/* ═══ DAY SUMMARY ═══ */
+.day-summary {
+  margin: 0 14px 0;
+  padding: 11px 14px;
+  background: var(--surface2);
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 2px;
+}
+.summary-item { display: flex; flex-direction: column; }
+.summary-label { font-size: 0.62rem; color: var(--text-faint); letter-spacing: 0.06em; text-transform: uppercase; }
+.summary-value { font-size: 0.75rem; color: var(--text-dim); margin-top: 1px; font-weight: 500; }
+
+/* ═══ HIGHLIGHT BANNER ═══ */
+.highlight-banner {
+  margin: 0 14px 12px;
+  padding: 10px 13px;
+  background: linear-gradient(90deg, rgba(212,168,67,0.1) 0%, rgba(212,168,67,0.04) 100%);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.5;
+}
+.banner-icon { flex-shrink: 0; font-size: 1rem; margin-top: 1px; }
+.banner-text strong { color: var(--gold); }
+
+/* ═══ HOTEL STRIP ═══ */
+.hotel-strip {
+  margin: 0 14px 14px;
+  padding: 11px 14px;
+  background: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hotel-strip-icon { font-size: 1.3rem; flex-shrink: 0; }
+.hotel-strip-name { font-size: 0.85rem; font-weight: 600; color: var(--gold); }
+.hotel-strip-dates { font-size: 0.7rem; color: var(--text-dim); margin-top: 1px; }
+
+/* ═══ WARN BOX ═══ */
+.warn-box {
+  margin: 0 14px 14px;
+  padding: 9px 13px;
+  background: rgba(224,112,112,0.07);
+  border: 1px solid rgba(224,112,112,0.25);
+  border-radius: 10px;
+  font-size: 0.73rem;
+  color: #e09090;
+  display: flex;
+  gap: 7px;
+  line-height: 1.5;
+}
+
+/* ═══ SECTION DIVIDER ═══ */
+.section-gap { height: 32px; }
+
+/* ═══ FOOTER ═══ */
+.footer {
+  text-align: center;
+  padding: 36px 20px 20px;
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+}
+.footer-icon { font-size: 1.4rem; display: block; margin-bottom: 10px; }
+
+/* ═══ ANIMATIONS ═══ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.day-block, .region-header, .food-section, .hotel-strip, .highlight-banner, .warn-box {
+  animation: fadeUp 0.35s ease both;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-stars"></div>
+  <span class="hero-icon">🕌</span>
+  <h1>土耳其 · 旅遊行程</h1>
+  <div class="hero-sub">Turkey Journey 2026</div>
+  <div class="hero-meta">
+    <div class="hero-pill">🗓 <span>9/24 — 10/10</span></div>
+    <div class="hero-pill">🌙 <span>17天 16夜</span></div>
+    <div class="hero-pill">✈️ <span>阿聯酋航空</span></div>
+    <div class="hero-pill">🌡 <span>約 22–30°C</span></div>
+  </div>
+</div>
+
+<!-- STICKY NAV -->
+<div class="sticky-nav">
+  <div class="nav-tabs" id="navTabs">
+    <button class="nav-tab active" onclick="scrollTo('r-cappadocia')">卡帕多奇亞</button>
+    <button class="nav-tab" onclick="scrollTo('r-izmir')">伊茲米爾</button>
+    <button class="nav-tab" onclick="scrollTo('r-pamukkale')">棉堡</button>
+    <button class="nav-tab" onclick="scrollTo('r-fethiye')">費特希耶</button>
+    <button class="nav-tab" onclick="scrollTo('r-istanbul')">伊斯坦堡</button>
+    <button class="nav-tab" onclick="scrollTo('r-depart')">返程</button>
+  </div>
+</div>
+
+<!-- LEGEND -->
+<div class="legend">
+  <div class="leg-item"><div class="leg-dot" style="background:var(--green)"></div>景點</div>
+  <div class="leg-item"><div class="leg-dot" style="background:var(--purple)"></div>體驗</div>
+  <div class="leg-item"><div class="leg-dot" style="background:var(--blue)"></div>機票/交通</div>
+  <div class="leg-item"><div class="leg-dot" style="background:var(--gold)"></div>飯店</div>
+  <div class="leg-item"><div class="leg-dot" style="background:var(--orange)"></div>美食</div>
+</div>
+
+<div class="content">
+
+<!-- ════════════════════════════════
+     出發日 9/24
+════════════════════════════════ -->
+<div class="region-header" id="r-depart-out" style="margin-top:20px">
+  <span class="region-icon">✈️</span>
+  <div>
+    <div class="region-name">出發日</div>
+    <div class="region-desc">台灣 → 杜拜轉機 → 伊斯坦堡</div>
+  </div>
+</div>
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 1</span>
+    <span class="day-date">9月24日</span><span class="day-weekday">（四）</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-flight">
+      <div class="tl-left">
+        <div class="tl-time">00:30</div>
+        <div class="tl-dot">✈️</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">阿聯酋航空 EK387 起飛</div>
+        <div class="tl-note">T2 航廈出發 · 記得提前 2.5 小時到機場辦理登機手續</div>
+        <div class="tl-tags"><span class="tl-tag">機票</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     卡帕多奇亞
+════════════════════════════════ -->
+<div class="region-header" id="r-cappadocia">
+  <span class="region-icon">🪨</span>
+  <div>
+    <div class="region-name">卡帕多奇亞</div>
+    <div class="region-desc">Cappadocia · 格雷梅 · 9/25–9/28（4天）</div>
+  </div>
+</div>
+
+<!-- 9/25 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 2</span>
+    <span class="day-date">9月25日</span><span class="day-weekday">（五）抵達</span>
+    <span class="day-weather">☀️ 約 22°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-flight">
+      <div class="tl-left"><div class="tl-dot">✈️</div></div>
+      <div class="tl-body">
+        <div class="tl-title">抵達伊斯坦堡轉機</div>
+        <div class="tl-note">轉搭國內線至開賽利機場（ASR），再轉車前往格雷梅，車程約 1 小時</div>
+        <div class="tl-tags"><span class="tl-tag">交通</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🪨</div></div>
+      <div class="tl-body">
+        <div class="tl-title">格雷梅市區初探</div>
+        <div class="tl-note">安頓後漫步小鎮，感受洞穴旅館氛圍，欣賞奇岩地貌夕陽</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="hotel-strip">
+  <span class="hotel-strip-icon">🏨</span>
+  <div>
+    <div class="hotel-strip-name">Avilla Cave Hotel · 格雷梅</div>
+    <div class="hotel-strip-dates">9/26 → 9/29 · 3 晚 · 洞穴主題旅館</div>
+  </div>
+</div>
+
+<!-- 9/26 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 3</span>
+    <span class="day-date">9月26日</span><span class="day-weekday">（六）</span>
+    <span class="day-weather">☀️ 約 23°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🪨</div></div>
+      <div class="tl-body">
+        <div class="tl-title">格雷梅市區深度漫步</div>
+        <div class="tl-note">探索洞穴咖啡廳、陶器工藝店、地毯工坊，感受卡帕多奇亞的魔幻質感</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-food">
+      <div class="tl-left"><div class="tl-dot">🍽</div></div>
+      <div class="tl-body">
+        <div class="tl-title">晚餐｜陶罐燉肉 Testi Kebabı</div>
+        <div class="tl-note">推薦 Old Greek House 或 Seten Restaurant，在洞穴餐廳享用陶罐烤肉，服務生在餐桌前敲破陶罐是儀式感滿點的體驗</div>
+        <div class="tl-tags"><span class="tl-tag">美食</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9/27 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 4</span>
+    <span class="day-date">9月27日</span><span class="day-weekday">（日）⭐ 精華日</span>
+    <span class="day-weather">☀️ 約 21°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-exp">
+      <div class="tl-left">
+        <div class="tl-time">05:30</div>
+        <div class="tl-dot">🎈</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">熱氣球 🎈 日出升空</div>
+        <div class="tl-note">建議選擇有 TURSAB 認證的公司（如 Royal Balloon、Butterfly Balloons）；飛行約 1 小時，可俯瞰精靈煙囪全景。需提前 3 日預訂，遇惡劣天氣可全額退款</div>
+        <div class="tl-tags"><span class="tl-tag">體驗</span><span class="tl-tag">必做</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">下午</div>
+        <div class="tl-dot">🏔</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">厄赫拉熱峽谷</div>
+        <div class="tl-note">火山岩構成的壯觀峽谷，可沿步道健行約 3–4 小時，地景震撼</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">⛪</div></div>
+      <div class="tl-body">
+        <div class="tl-title">Selime 修道院</div>
+        <div class="tl-note">峽谷盡頭的岩壁修道院，規模如同小型城市，9世紀起鑿岩而成</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🏛</div></div>
+      <div class="tl-body">
+        <div class="tl-title">阿茲卡拉漢驛站</div>
+        <div class="tl-note">絲路上保存最完整的卡拉旺驛站，13世紀塞爾柱時期建築</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9/28 -->
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 5</span>
+    <span class="day-date">9月28日</span><span class="day-weekday">（一）</span>
+    <span class="day-weather">☀️ 約 22°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-exp">
+      <div class="tl-left">
+        <div class="tl-time">早晨</div>
+        <div class="tl-dot">🎈</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">熱氣球（備用日）</div>
+        <div class="tl-note">若 9/27 因天氣取消，此日為備用補飛日</div>
+        <div class="tl-tags"><span class="tl-tag">體驗</span><span class="tl-tag">備用</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">上午</div>
+        <div class="tl-dot">🗿</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">格雷梅露天博物館</div>
+        <div class="tl-note">10–13世紀岩石教堂群，壁畫保存完好，聯合國世界遺產。建議 09:00 前進場避開人潮</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">世界遺產</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🍄</div></div>
+      <div class="tl-body">
+        <div class="tl-title">帕夏巴精靈煙囪</div>
+        <div class="tl-note">三頭菇狀奇岩，是卡帕多奇亞最標誌性的地景，下午光線最美</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🏛</div></div>
+      <div class="tl-body">
+        <div class="tl-title">卡伊馬克利地下城</div>
+        <div class="tl-note">8層深的地下城市，最深可達地下 80 公尺，穿梭其中如電影場景。建議穿防滑鞋，攜帶手電筒</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-exp">
+      <div class="tl-left">
+        <div class="tl-time">傍晚</div>
+        <div class="tl-dot">🐎</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">Dalton 馬場騎馬</div>
+        <div class="tl-note">在精靈煙囪間策馬而行，是卡帕多奇亞最浪漫的體驗之一</div>
+        <div class="tl-tags"><span class="tl-tag">體驗</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 卡帕多奇亞美食 -->
+<div class="food-section">
+  <div class="food-section-header">
+    <span>🍽</span>
+    <div class="food-section-title">卡帕多奇亞 · 必吃美食</div>
+  </div>
+  <div class="food-cards">
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🏺</span>
+        <div class="food-info">
+          <div class="food-name">陶罐燉肉</div>
+          <div class="food-name-en">Testi Kebabı</div>
+          <div class="food-badges"><span class="food-badge must">必吃</span><span class="food-badge">卡帕多奇亞限定</span></div>
+        </div>
+      </div>
+      <div class="food-desc">密封陶罐小火長燉的羊肉或雞肉料理，服務生在餐桌前敲破陶罐，香氣四溢。是卡帕多奇亞最具儀式感的美食體驗，推薦在洞穴餐廳享用。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍷</span>
+        <div class="food-info">
+          <div class="food-name">卡帕多奇亞葡萄酒</div>
+          <div class="food-name-en">Cappadocia Wine</div>
+          <div class="food-badges"><span class="food-badge">當地釀造</span></div>
+        </div>
+      </div>
+      <div class="food-desc">火山土壤孕育的葡萄酒，風味獨特。格雷梅市區有多家酒莊提供品酒，Kocabağ Winery 是當地最知名的酒莊之一。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍦</span>
+        <div class="food-info">
+          <div class="food-name">土耳其冰淇淋</div>
+          <div class="food-name-en">Dondurma</div>
+          <div class="food-badges"><span class="food-badge must">必玩</span><span class="food-badge cheap">平價</span></div>
+        </div>
+      </div>
+      <div class="food-desc">以蘭莖粉製成，黏稠有彈性。最好玩的是冰淇淋小販的「整人表演」——拿你的冰又縮回去，最後才給你，是土耳其街頭最歡樂的互動。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">☕</span>
+        <div class="food-info">
+          <div class="food-name">土耳其咖啡 + 算命</div>
+          <div class="food-name-en">Türk Kahvesi</div>
+          <div class="food-badges"><span class="food-badge">文化體驗</span></div>
+        </div>
+      </div>
+      <div class="food-desc">超濃縮砂銅壺煮法，不過濾直接飲用，喝完翻轉杯子等咖啡渣乾掉後可請店家「算命」，是土耳其文化中有趣的傳統。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     伊茲米爾
+════════════════════════════════ -->
+<div class="region-header" id="r-izmir">
+  <span class="region-icon">🌊</span>
+  <div>
+    <div class="region-name">伊茲米爾 & 以弗所</div>
+    <div class="region-desc">İzmir · Şirince · Efes · 9/29–10/2（4天）</div>
+  </div>
+</div>
+
+<!-- 9/29 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 6</span>
+    <span class="day-date">9月29日</span><span class="day-weekday">（二）</span>
+    <span class="day-weather">🌤 約 27°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">途中</div>
+        <div class="tl-dot">🌊</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">圖滋湖（鹽湖）</div>
+        <div class="tl-note">土耳其第二大湖，乾季呈現雪白鹽床，倒影天空如天空之鏡，建議清晨或傍晚前往拍照效果最佳</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">拍照</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">傍晚</div>
+        <div class="tl-dot">🏙</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">伊茲米爾抵達</div>
+        <div class="tl-note">土耳其第三大城市，愛琴海港口城市，漫步科爾納克海濱大道欣賞黃昏</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9/30 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 7</span>
+    <span class="day-date">9月30日</span><span class="day-weekday">（三）</span>
+    <span class="day-weather">☀️ 約 27°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">上午</div>
+        <div class="tl-dot">🍇</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">席林傑小鎮</div>
+        <div class="tl-note">希臘裔村落，石板路兩旁滿是果酒小店、手工皂、橄欖油。以自釀水果酒（草莓、桃子、蘋果）聞名，可免費試喝。海拔較高，清涼宜人</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">試酒</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">下午</div>
+        <div class="tl-dot">🏙</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">伊茲米爾市區</div>
+        <div class="tl-note">逛克茲拉爾西集市、品嘗愛琴海海鮮，漫步歷史街區</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 10/1 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 8</span>
+    <span class="day-date">10月1日</span><span class="day-weekday">（四）⭐ 世界遺產日</span>
+    <span class="day-weather">☀️ 約 26°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">上午</div>
+        <div class="tl-dot">🏛</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">以弗所古城</div>
+        <div class="tl-note">古羅馬帝國第二大城，保存最完整的古代遺址之一。必看：塞爾蘇斯圖書館正面、大劇場（可容納 25000 人）、哈德良神廟。建議 08:30 開門即入場避開人潮</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">世界遺產</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">下午</div>
+        <div class="tl-dot">🍇</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">席林傑市區（再訪）</div>
+        <div class="tl-note">下午光線下再度漫步小鎮，可帶走水果酒與橄欖油作伴手禮</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 10/2 -->
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 9</span>
+    <span class="day-date">10月2日</span><span class="day-weekday">（五）移動日</span>
+    <span class="day-weather">☀️ 約 25°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">上午</div>
+        <div class="tl-dot">🏛</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">以弗所市區周邊</div>
+        <div class="tl-note">塞爾丘克城堡、聖約翰教堂遺址，輕鬆漫步</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-transit">
+      <div class="tl-left">
+        <div class="tl-time">下午</div>
+        <div class="tl-dot">🚌</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">前往棉堡</div>
+        <div class="tl-note">搭乘長途巴士或包車前往代尼茲利，再轉至帕穆卡萊，車程約 2.5–3 小時</div>
+        <div class="tl-tags"><span class="tl-tag">交通</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 伊茲米爾美食 -->
+<div class="food-section">
+  <div class="food-section-header">
+    <span>🍽</span>
+    <div class="food-section-title">伊茲米爾 · 必吃美食</div>
+  </div>
+  <div class="food-cards">
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🐟</span>
+        <div class="food-info">
+          <div class="food-name">愛琴海新鮮海鮮</div>
+          <div class="food-name-en">Ege Deniz Ürünleri</div>
+          <div class="food-badges"><span class="food-badge must">必吃</span><span class="food-badge sea">海鮮</span></div>
+        </div>
+      </div>
+      <div class="food-desc">伊茲米爾靠海，海鮮極新鮮。推薦科爾納克大道旁的海鮮餐廳，點烤魚（Balık Izgara）或炸牡蠣（Kalamar），佐愛琴海海景。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🥙</span>
+        <div class="food-info">
+          <div class="food-name">伊茲米爾特色早餐</div>
+          <div class="food-name-en">İzmir Kahvaltısı</div>
+          <div class="food-badges"><span class="food-badge">當地特色</span></div>
+        </div>
+      </div>
+      <div class="food-desc">土耳其早餐本就豐盛——起司、橄欖、蜂蜜、番茄、黃瓜、雞蛋料理一字排開，伊茲米爾的早餐文化更甚，可在科爾納克一帶的咖啡廳慢慢享用。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍷</span>
+        <div class="food-info">
+          <div class="food-name">席林傑水果酒</div>
+          <div class="food-name-en">Şirince Şarabı</div>
+          <div class="food-badges"><span class="food-badge">免費試喝</span><span class="food-badge">伴手禮</span></div>
+        </div>
+      </div>
+      <div class="food-desc">草莓、桃子、蘋果等多種口味，各家可免費試飲，選自己喜歡的帶走。小瓶裝攜帶方便，適合當伴手禮。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     棉堡
+════════════════════════════════ -->
+<div class="region-header" id="r-pamukkale">
+  <span class="region-icon">🌨</span>
+  <div>
+    <div class="region-name">棉堡</div>
+    <div class="region-desc">Pamukkale · 薩爾達湖 · 10/2–10/4（3天）</div>
+  </div>
+</div>
+
+<!-- 棉堡 10/2–3 合併 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 9–10</span>
+    <span class="day-date">10月2–3日</span><span class="day-weekday">⭐ 棉花梯田</span>
+    <span class="day-weather">☀️ 約 26°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🌨</div></div>
+      <div class="tl-body">
+        <div class="tl-title">棉堡石灰岩梯田</div>
+        <div class="tl-note">純白棉花狀溫泉梯田，為聯合國世界遺產。入場需赤腳行走（現場有置物袋），溫泉水全年溫熱。建議日落前 1 小時上山，光線最美。06:30–21:00 開放</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">世界遺產</span><span class="tl-tag">赤腳</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🏟</div></div>
+      <div class="tl-body">
+        <div class="tl-title">希拉波利斯古城</div>
+        <div class="tl-note">棉堡頂部的古羅馬遺址，包含保存完整的大劇場與古墓群，可俯瞰棉堡梯田全景</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🏊</div></div>
+      <div class="tl-body">
+        <div class="tl-title">薩爾達湖</div>
+        <div class="tl-note">被稱為「土耳其馬爾地夫」，湖水清澈見底呈翠綠色，是一處絕美天然泳池。距棉堡約 45 分鐘車程，可安排半日遊</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">游泳</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-exp">
+      <div class="tl-left"><div class="tl-dot">🛁</div></div>
+      <div class="tl-body">
+        <div class="tl-title">旅館設施享受</div>
+        <div class="tl-note">棉堡區不少飯店擁有古羅馬遺跡游泳池（Antique Pool），可在有 2000 年歷史的石柱間游泳，是獨特體驗</div>
+        <div class="tl-tags"><span class="tl-tag">體驗</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 11</span>
+    <span class="day-date">10月4日</span><span class="day-weekday">（日）移動至費特希耶</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-transit">
+      <div class="tl-left"><div class="tl-dot">🚌</div></div>
+      <div class="tl-body">
+        <div class="tl-title">棉堡 → 費特希耶</div>
+        <div class="tl-note">長途巴士或包車約 3–4 小時，沿途可欣賞地中海公路風光</div>
+        <div class="tl-tags"><span class="tl-tag">交通</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 棉堡美食 -->
+<div class="food-section">
+  <div class="food-section-header">
+    <span>🍽</span>
+    <div class="food-section-title">棉堡區 · 必吃美食</div>
+  </div>
+  <div class="food-cards">
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🥩</span>
+        <div class="food-info">
+          <div class="food-name">沙威瑪</div>
+          <div class="food-name-en">Döner Kebab</div>
+          <div class="food-badges"><span class="food-badge must">國民美食</span><span class="food-badge cheap">平價</span></div>
+        </div>
+      </div>
+      <div class="food-desc">旋轉烤架削下的羊肉或雞肉夾入麵餅，加蔬菜與醬料。幾乎每條街都有，是土耳其最家常的街頭美食，一份約 50–100 里拉。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍩</span>
+        <div class="food-info">
+          <div class="food-name">巴克拉瓦</div>
+          <div class="food-name-en">Baklava</div>
+          <div class="food-badges"><span class="food-badge sweet">甜點</span><span class="food-badge must">必買</span></div>
+        </div>
+      </div>
+      <div class="food-desc">千層酥皮夾入開心果或核桃，淋上蜂蜜糖漿烘烤，酥脆香甜。土耳其到處都有，但以加濟安泰普的品質最頂尖，各地甜點店均可買到。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     費特希耶
+════════════════════════════════ -->
+<div class="region-header" id="r-fethiye">
+  <span class="region-icon">⛵</span>
+  <div>
+    <div class="region-name">費特希耶</div>
+    <div class="region-desc">Fethiye · 地中海 · 10/4–10/6（3天）</div>
+  </div>
+</div>
+
+<!-- 10/4-5 費特希耶 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 11–12</span>
+    <span class="day-date">10月4–5日</span><span class="day-weekday">⭐ 地中海</span>
+    <span class="day-weather">☀️ 約 28°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-exp">
+      <div class="tl-left"><div class="tl-dot">🤿</div></div>
+      <div class="tl-body">
+        <div class="tl-title">地中海潛水 🤿</div>
+        <div class="tl-note">費特希耶附近有多處一日浮潛跳島行程（Blue Cave、Butterfly Valley），通常包船+午餐+浮潛裝備，全天遊覽多個海灣。水溫 24°C，能見度極佳</div>
+        <div class="tl-tags"><span class="tl-tag">體驗</span><span class="tl-tag">必做</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">⛵</div></div>
+      <div class="tl-body">
+        <div class="tl-title">費特希耶市區 & 港口</div>
+        <div class="tl-note">古利西亞岩墓、海濱餐廳、市集採購。傍晚在港邊喝茶看帆船停靠，十分愜意</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 10/6 耍廢 + 移動 -->
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 13</span>
+    <span class="day-date">10月6日</span><span class="day-weekday">（二）移動至伊斯坦堡</span>
+    <span class="day-weather">🌤 約 27°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left">
+        <div class="tl-time">上午</div>
+        <div class="tl-dot">🏖</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">費特希耶耍廢 🏖</div>
+        <div class="tl-note">最後一個海灘早晨，悠閒享受地中海陽光，行前放鬆充電</div>
+        <div class="tl-tags"><span class="tl-tag">休閒</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-transit">
+      <div class="tl-left">
+        <div class="tl-time">下午</div>
+        <div class="tl-dot">✈️</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">飛往伊斯坦堡</div>
+        <div class="tl-note">搭國內線至伊斯坦堡，費特希耶附近的達拉曼機場（DLM）起飛，飛行約 1 小時</div>
+        <div class="tl-tags"><span class="tl-tag">交通</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 費特希耶美食 -->
+<div class="food-section">
+  <div class="food-section-header">
+    <span>🍽</span>
+    <div class="food-section-title">費特希耶 · 必吃美食</div>
+  </div>
+  <div class="food-cards">
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🐟</span>
+        <div class="food-info">
+          <div class="food-name">地中海烤魚</div>
+          <div class="food-name-en">Balık Izgara</div>
+          <div class="food-badges"><span class="food-badge must">必吃</span><span class="food-badge sea">新鮮</span></div>
+        </div>
+      </div>
+      <div class="food-desc">費特希耶港口餐廳的烤鱸魚或烤鯛魚，現點現烤，搭配愛琴海橄欖油和新鮮沙拉。推薦港口旁的 Meğri Restaurant，是當地人氣老店。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🥗</span>
+        <div class="food-info">
+          <div class="food-name">地中海沙拉 + 梅澤</div>
+          <div class="food-name-en">Meze</div>
+          <div class="food-badges"><span class="food-badge">開胃小菜</span></div>
+        </div>
+      </div>
+      <div class="food-desc">土耳其式小菜拼盤，涵蓋鷹嘴豆泥（Hummus）、茄子泥（Baba Ghanoush）、優格黃瓜醬等，搭配現烤麵包一起吃，清爽解膩。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     伊斯坦堡
+════════════════════════════════ -->
+<div class="region-header" id="r-istanbul">
+  <span class="region-icon">🕌</span>
+  <div>
+    <div class="region-name">伊斯坦堡</div>
+    <div class="region-desc">İstanbul · 10/6–10/10（4天）</div>
+  </div>
+</div>
+
+<!-- 10/6-9 伊斯坦堡 -->
+<div class="day-block">
+  <div class="day-header">
+    <span class="day-badge">DAY 13–16</span>
+    <span class="day-date">10月6日—9日</span><span class="day-weekday">伊斯坦堡深度</span>
+    <span class="day-weather">🌤 約 23°C</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🕌</div></div>
+      <div class="tl-body">
+        <div class="tl-title">聖索菲亞大教堂</div>
+        <div class="tl-note">拜占庭帝國 537 年建成，歷經教堂→清真寺→博物館→清真寺的傳奇身世。圓頂直徑 31 公尺，金色馬賽克壁畫震撼人心。週一休館，需提前網路購票</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">世界遺產</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🔵</div></div>
+      <div class="tl-body">
+        <div class="tl-title">藍色清真寺</div>
+        <div class="tl-note">以 2 萬片藍色伊茲尼克磁磚裝飾而得名，為現役清真寺（禮拜時間禁入）。外觀 6 根宣禮塔是奧斯曼建築極致，免費開放</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">免費</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">💧</div></div>
+      <div class="tl-body">
+        <div class="tl-title">地下水宮殿</div>
+        <div class="tl-note">6 世紀拜占庭地下儲水系統，336 根羅馬石柱在幽暗水中倒影極具電影感。入口光線昏暗，手機補光很重要</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🏰</div></div>
+      <div class="tl-body">
+        <div class="tl-title">托普卡帕宮</div>
+        <div class="tl-note">奧斯曼帝國 400 年王宮，蘇萊曼大帝的居所，後宮區域需另購票。週二休館，建議買含後宮的聯票</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🛥</div></div>
+      <div class="tl-body">
+        <div class="tl-title">博斯普魯斯海峽遊船</div>
+        <div class="tl-note">橫跨歐亞大陸的海峽，日落航線最推薦。可欣賞多瑪巴切宮、博斯普魯斯大橋、水岸豪宅。注意碼頭附近「擦鞋騙局」，不要接受陌生人的免費服務</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">日落推薦</span></div>
+      </div>
+    </div>
+    <div class="tl-item c-sight">
+      <div class="tl-left"><div class="tl-dot">🛍</div></div>
+      <div class="tl-body">
+        <div class="tl-title">大市集 & 香料市集</div>
+        <div class="tl-note">有頂大市集是全球最古老市集之一，5000+ 家商店。注意信用卡刷卡務必確認金額再簽名。香料市集的軟糖可試吃後再買，品質較有保證</div>
+        <div class="tl-tags"><span class="tl-tag">景點</span><span class="tl-tag">購物</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="highlight-banner">
+  <span class="banner-icon">💡</span>
+  <div class="banner-text">
+    <strong>伊斯坦堡小提醒：</strong>加拉塔橋下的鯖魚三明治攤販是最地道的街頭體驗，建議晚餐前去排隊試試。大市集若用信用卡消費，全程目視對方刷卡，不要讓卡片離開視線。
+  </div>
+</div>
+
+<!-- 伊斯坦堡美食 -->
+<div class="food-section">
+  <div class="food-section-header">
+    <span>🍽</span>
+    <div class="food-section-title">伊斯坦堡 · 必吃美食</div>
+  </div>
+  <div class="food-cards">
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🐟</span>
+        <div class="food-info">
+          <div class="food-name">鯖魚三明治</div>
+          <div class="food-name-en">Balık Ekmek</div>
+          <div class="food-badges"><span class="food-badge must">必吃</span><span class="food-badge cheap">超平價</span></div>
+        </div>
+      </div>
+      <div class="food-desc">加拉塔橋下漁船直接料理的鯖魚夾入麵包，配生洋蔥與萵苣，是伊斯坦堡最經典的街頭美食。在埃米諾努（Eminönü）碼頭旁的攤販購買，價格約 50–80 里拉。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🥙</span>
+        <div class="food-info">
+          <div class="food-name">伊斯坦堡烤肉</div>
+          <div class="food-name-en">Kebap</div>
+          <div class="food-badges"><span class="food-badge must">必吃</span></div>
+        </div>
+      </div>
+      <div class="food-desc">推薦 Şehzade Cağ Kebap（卡拉科伊肉丸，曾獲米其林推薦）或 Hamdi Restaurant（托普卡帕宮附近，眺望金角灣景觀）。炭火烤羊肉搭配優格醬，無羊腥味。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🥐</span>
+        <div class="food-info">
+          <div class="food-name">芝麻圈</div>
+          <div class="food-name-en">Simit</div>
+          <div class="food-badges"><span class="food-badge cheap">1–2 里拉</span><span class="food-badge">早餐</span></div>
+        </div>
+      </div>
+      <div class="food-desc">土耳其版貝果，外層裹滿芝麻，街頭到處可見推著手推車的攤販叫賣。配一杯土耳其紅茶（Çay）是最道地的伊斯坦堡早餐。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🦪</span>
+        <div class="food-info">
+          <div class="food-name">淡菜鑲飯</div>
+          <div class="food-name-en">Midye Dolma</div>
+          <div class="food-badges"><span class="food-badge cheap">超平價</span><span class="food-badge">街頭小吃</span></div>
+        </div>
+      </div>
+      <div class="food-desc">貽貝殼中填入香料米飯，加檸檬汁提味，街頭隨處可見。一口一個，幾里拉一顆，是伊斯坦堡最具代表性的夜市小吃。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍔</span>
+        <div class="food-info">
+          <div class="food-name">濕漢堡</div>
+          <div class="food-name-en">Islak Burger</div>
+          <div class="food-badges"><span class="food-badge">深夜場</span><span class="food-badge cheap">平價</span></div>
+        </div>
+      </div>
+      <div class="food-desc">以番茄大蒜醬蒸熟的小漢堡，外皮潮濕微辣，是伊斯坦堡獨特的深夜小吃。Taksim 廣場附近的 Kizilkayalar 是最著名的老店，排隊也值得。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍬</span>
+        <div class="food-info">
+          <div class="food-name">土耳其軟糖</div>
+          <div class="food-name-en">Turkish Delight / Lokum</div>
+          <div class="food-badges"><span class="food-badge sweet">甜點</span><span class="food-badge">伴手禮</span></div>
+        </div>
+      </div>
+      <div class="food-desc">玫瑰、開心果、石榴等多種口味，香料市集（Mısır Çarşısı）可現場試吃，按重量計價。推薦 Doğu Pazarı 老店，品質穩定，價格公道。</div>
+    </div>
+    <div class="food-card">
+      <div class="food-card-top">
+        <span class="food-emoji">🍵</span>
+        <div class="food-info">
+          <div class="food-name">土耳其紅茶 & 蘋果茶</div>
+          <div class="food-name-en">Çay / Elma Çayı</div>
+          <div class="food-badges"><span class="food-badge">文化必體驗</span></div>
+        </div>
+      </div>
+      <div class="food-desc">土耳其人一天喝 5–10 杯紅茶，逛市集時商家都會免費奉茶。蘋果茶（冰熱均可）是觀光客最愛，甜香清爽。在有頂市集談價錢時接受一杯茶，是當地的交易文化。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     返程
+════════════════════════════════ -->
+<div class="region-header" id="r-depart">
+  <span class="region-icon">🛫</span>
+  <div>
+    <div class="region-name">返程日</div>
+    <div class="region-desc">伊斯坦堡 → 台灣</div>
+  </div>
+</div>
+<div class="day-block last">
+  <div class="day-header">
+    <span class="day-badge">DAY 17</span>
+    <span class="day-date">10月10日</span><span class="day-weekday">（六）回家</span>
+  </div>
+  <div class="timeline">
+    <div class="tl-item c-flight">
+      <div class="tl-left">
+        <div class="tl-time">19:35</div>
+        <div class="tl-dot">✈️</div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-title">阿聯酋航空 EK122 起飛</div>
+        <div class="tl-note">建議出發前 3 小時抵達機場。最後在免稅店補買巴克拉瓦與土耳其軟糖！</div>
+        <div class="tl-tags"><span class="tl-tag">機票</span><span class="tl-tag">回家</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="warn-box">
+  ⚠️ <span>10 月伊斯坦堡早晚溫差可達 10°C，建議帶一件薄外套。大市集與景點周邊扒竊猖獗，使用防盜包並分散存放現金。</span>
+</div>
+
+</div><!-- end content -->
+
+<div class="footer">
+  <span class="footer-icon">🌙</span>
+  土耳其 · 17 天 16 夜 · 2026 秋
+</div>
+
+<script>
+function scrollTo(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const offset = 55;
+  const top = el.getBoundingClientRect().top + window.scrollY - offset;
+  window.scrollTo({ top, behavior: 'smooth' });
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+}
+
+// Stagger animations
+document.querySelectorAll('.day-block, .region-header, .food-section, .hotel-strip, .highlight-banner, .warn-box').forEach((el, i) => {
+  el.style.animationDelay = (i * 0.03) + 's';
+});
+
+// Active nav on scroll
+const sections = ['r-cappadocia','r-izmir','r-pamukkale','r-fethiye','r-istanbul','r-depart'];
+const tabs = document.querySelectorAll('.nav-tab');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top < 120) current = id;
+  });
+  if (!current) return;
+  tabs.forEach((t, i) => {
+    t.classList.toggle('active', sections[i] === current);
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
