@@ -37,7 +37,7 @@
   --border: rgba(255,255,255,0.07);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -134,17 +134,19 @@ body {
   cursor: pointer;
   white-space: nowrap;
   border-bottom: 2px solid transparent;
-  transition: all 0.2s;
+  transition: color 0.2s, border-color 0.2s;
   font-family: 'Noto Sans TC', sans-serif;
   background: none;
-  border-top: none; border-left: none; border-right: none;
+  text-decoration: none;
+  display: block;
   letter-spacing: 0.03em;
+  -webkit-tap-highlight-color: rgba(212,168,67,0.15);
 }
-.nav-tab:hover { color: var(--text-dim); }
-.nav-tab.active {
+.nav-tab:hover, .nav-tab:active {
   color: var(--gold);
   border-bottom-color: var(--gold);
 }
+.nav-tab:visited { color: var(--text-faint); }
 
 /* ═══ LEGEND ═══ */
 .legend {
@@ -501,12 +503,12 @@ body {
 <!-- STICKY NAV -->
 <div class="sticky-nav">
   <div class="nav-tabs" id="navTabs">
-    <button class="nav-tab active" onclick="scrollTo('r-cappadocia')">卡帕多奇亞</button>
-    <button class="nav-tab" onclick="scrollTo('r-izmir')">伊茲米爾</button>
-    <button class="nav-tab" onclick="scrollTo('r-pamukkale')">棉堡</button>
-    <button class="nav-tab" onclick="scrollTo('r-fethiye')">費特希耶</button>
-    <button class="nav-tab" onclick="scrollTo('r-istanbul')">伊斯坦堡</button>
-    <button class="nav-tab" onclick="scrollTo('r-depart')">返程</button>
+    <a class="nav-tab" href="#r-cappadocia">卡帕多奇亞</a>
+    <a class="nav-tab" href="#r-izmir">伊茲米爾</a>
+    <a class="nav-tab" href="#r-pamukkale">棉堡</a>
+    <a class="nav-tab" href="#r-fethiye">費特希耶</a>
+    <a class="nav-tab" href="#r-istanbul">伊斯坦堡</a>
+    <a class="nav-tab" href="#r-depart">返程</a>
   </div>
 </div>
 
